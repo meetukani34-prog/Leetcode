@@ -80,6 +80,7 @@ Welcome to my LeetCode repository! This repository serves as a personal archive 
 | [1539-kth-missing-positive-number](https://github.com/meetukani34-prog/Leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1550-three-consecutive-odds](https://github.com/meetukani34-prog/Leetcode/tree/master/1550-three-consecutive-odds) |
 | [1901-find-a-peak-element-ii](https://github.com/meetukani34-prog/Leetcode/tree/master/1901-find-a-peak-element-ii) |
+| [2295-replace-elements-in-an-array](https://github.com/meetukani34-prog/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/meetukani34-prog/Leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -94,6 +95,7 @@ Welcome to my LeetCode repository! This repository serves as a personal archive 
 | [0387-first-unique-character-in-a-string](https://github.com/meetukani34-prog/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/meetukani34-prog/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/meetukani34-prog/Leetcode/tree/master/0567-permutation-in-string) |
+| [2295-replace-elements-in-an-array](https://github.com/meetukani34-prog/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/meetukani34-prog/Leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Sorting
 |  |
@@ -300,6 +302,7 @@ Welcome to my LeetCode repository! This repository serves as a personal archive 
 | [0412-fizz-buzz](https://github.com/meetukani34-prog/Leetcode/tree/master/0412-fizz-buzz) |
 | [1688-count-of-matches-in-tournament](https://github.com/meetukani34-prog/Leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/meetukani34-prog/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2295-replace-elements-in-an-array](https://github.com/meetukani34-prog/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
