@@ -359,6 +359,7 @@ Welcome to my LeetCode repository! This repository serves as a personal archive 
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/meetukani34-prog/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0572-subtree-of-another-tree](https://github.com/meetukani34-prog/Leetcode/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/meetukani34-prog/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/meetukani34-prog/Leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -408,11 +409,13 @@ Welcome to my LeetCode repository! This repository serves as a personal archive 
 | [0257-binary-tree-paths](https://github.com/meetukani34-prog/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0572-subtree-of-another-tree](https://github.com/meetukani34-prog/Leetcode/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/meetukani34-prog/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/meetukani34-prog/Leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/meetukani34-prog/Leetcode/tree/master/0100-same-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/meetukani34-prog/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/meetukani34-prog/Leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Binary Tree
 |  |
 | ------- |
@@ -426,6 +429,7 @@ Welcome to my LeetCode repository! This repository serves as a personal archive 
 | [0257-binary-tree-paths](https://github.com/meetukani34-prog/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0572-subtree-of-another-tree](https://github.com/meetukani34-prog/Leetcode/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/meetukani34-prog/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/meetukani34-prog/Leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## String Matching
 |  |
 | ------- |
@@ -447,6 +451,7 @@ Welcome to my LeetCode repository! This repository serves as a personal archive 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/meetukani34-prog/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/meetukani34-prog/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/meetukani34-prog/Leetcode/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Memoization
 |  |
 | ------- |
