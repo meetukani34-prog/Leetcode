@@ -121,6 +121,7 @@ Welcome to my LeetCode repository! This repository serves as a personal archive 
 | [0204-count-primes](https://github.com/meetukani34-prog/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/meetukani34-prog/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/meetukani34-prog/Leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/meetukani34-prog/Leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/meetukani34-prog/Leetcode/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/meetukani34-prog/Leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/meetukani34-prog/Leetcode/tree/master/0509-fibonacci-number) |
@@ -460,4 +461,8 @@ Welcome to my LeetCode repository! This repository serves as a personal archive 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/meetukani34-prog/Leetcode/tree/master/0070-climbing-stairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/meetukani34-prog/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
